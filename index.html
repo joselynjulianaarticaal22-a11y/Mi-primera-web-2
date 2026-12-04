@@ -1,34 +1,225 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mi Sitio Web - 1º Bachillerato</title>
+    <title>Stray Kids</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
-        <h1 id="titulo-principal">¡Bienvenidos a Mi Proyecto Web!</h1>
-        <p>Página creada para la asignatura de Informática I</p>
+        <h1 id="titulo-principal">Stray Kids</h1>
+        <p>Página creada para informar sobre la discografía y trayectoria del grupo surcoreano Stray Kids.</p>
     </header>
 
     <main>
+
+        <!-- PRESENTACIÓN -->
         <section class="tarjeta">
             <h2>Sobre este sitio</h2>
-            <p>Este es mi primer sitio web maquetado en HTML, estilizado con CSS y publicado en GitHub Pages.</p>
+
+            <p>
+                Este es mi primer sitio web.
+            </p>
         </section>
 
+        <!-- TABLA -->
+        <section class="tarjeta">
+            <h2>Algunos integrantes</h2>
+
+            <table>
+                <tr>
+                    <th>Integrante</th>
+                    <th>Nombre completo</th>
+                    <th>Nacionalidad</th>
+                </tr>
+                <tr>
+                    <td>Bang Chan</td>
+                    <td>Christopher Bang</td>
+                    <td>Australiano</td>
+                </tr>
+                <tr>
+                    <td>Lee Know</td>
+                    <td>Lee Min-ho</td>
+                    <td>Surcoreano</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="tarjeta">
+            <h2>¡Queremos conocer tu opinión!</h2>
+
+            <form action="#">
+                <label for="fname">Nombre:</label><br>
+                <input type="text" id="fname" name="fname"
+                    placeholder="Escribe tu nombre"><br>
+
+                <label for="lname">Integrante favorito:</label><br>
+                <input type="text" id="lname" name="lname"
+                    placeholder="Tu bias de Stray Kids"><br><br>
+
+                <input type="submit" value="Enviar">
+            </form>
+
+            <p>Comparte con nosotros quién es tu integrante favorito.</p>
+        </section>
+
+        <!-- LISTAS -->
+        <section class="tarjeta">
+            <h2>Discografía destacada</h2>
+
+            <ul>
+                <li>NOEASY</li>
+                <li>ODDINARY</li>
+                <li>5-STAR</li>
+            </ul>
+
+            <h2>Miembros del grupo</h2>
+
+            <ol>
+                <li>Bang Chan</li>
+                <li>Lee Know</li>
+                <li>Changbin</li>
+                <li>Hyunjin</li>
+                <li>Han</li>
+                <li>Felix</li>
+                <li>Seungmin</li>
+                <li>I.N</li>
+            </ol>
+
+            <h2>Información del grupo</h2>
+
+            <dl>
+                <dt>Nombre</dt>
+                <dd>Stray Kids</dd>
+
+                <dt>Debut</dt>
+                <dd>2018</dd>
+
+                <dt>Fandom</dt>
+                <dd>STAY</dd>
+            </dl>
+        </section>
+
+        <!-- GALERÍA DE IMÁGENES -->
+        <section class="tarjeta">
+            <h2>Conoce a los integrantes</h2>
+
+            <div class="container">
+
+                <div>
+                    <picture>
+                        <img src="imagenes/bangchan.jpg" alt="Bang Chan">
+                    </picture>
+                    <p>Bang Chan</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/leeknow.jpg" alt="Lee Know">
+                    </picture>
+                    <p>Lee Know</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/changbin.jpg" alt="Changbin">
+                    </picture>
+                    <p>Changbin</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/hyunjin.jpg" alt="Hyunjin">
+                    </picture>
+                    <p>Hyunjin</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/han.jpg" alt="Han">
+                    </picture>
+                    <p>Han</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/felix.jpg" alt="Felix">
+                    </picture>
+                    <p>Felix</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/seungmin.jpg" alt="Seungmin">
+                    </picture>
+                    <p>Seungmin</p>
+                </div>
+
+                <div>
+                    <picture>
+                        <img src="imagenes/in.jpg" alt="I.N">
+                    </picture>
+                    <p>I.N</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INFORMACIÓN SOBRE LOS INTEGRANTES -->
+        <section class="tarjeta">
+            <h2>Conociendo al grupo</h2>
+
+            <p>
+                Para conocer el grupo, hay que conocer a sus integrantes.
+                Stray Kids está formado por ocho miembros.
+                Bang Chan y Felix tienen nacionalidad australiana
+                y ascendencia coreana. Los otros seis integrantes
+                son surcoreanos.
+            </p>
+
+            <p>
+                Debido a las leyes surcoreana, los integrantes
+                que tienen obligación de realizar el servicio militar
+                tendrán que cumplirlo.
+            </p>
+        </section>
+
+        <!-- ENLACE -->
+        <section class="tarjeta">
+            <h2>Más información</h2>
+
+            <p>
+                <a href="https://straykids.jype.com/" target="_blank">
+                    Visita la página oficial de Stray Kids
+                </a>
+            </p>
+        </section>
+
+        <!-- INTERACTIVIDAD -->
         <section class="tarjeta">
             <h2>Interactividad</h2>
-            <button onclick="cambiarMensaje()">¡Haz clic aquí!</button>
-            <p id="mensaje-interactivo">Esperando clic...</p>
+
+            <button onclick="cambiarMensaje()">
+                ¡Haz clic aquí!
+            </button>
+
+            <p id="mensaje-interactivo">
+                Esperando clic...
+            </p>
         </section>
+
     </main>
 
     <footer>
-        <p>Creado por [Tu Nombre] - I.E.S. Pablo Gargallo</p>
+        <p>Creado por Joselyn - I.E.S. Pablo Gargallo</p>
     </footer>
 
     <script src="script.js"></script>
+
 </body>
 </html>
