@@ -1,47 +1,111 @@
+/* ESTILO GENERAL */
 body {
-   font-family: Arial, sans-serif;
-   background-color: #f4f4f4;
-   color: #000000;
-   margin: 0;
-   padding: 20px;
-   text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #000000;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
 }
 
-
+/* ENCABEZADO */
 header {
-   background-color: #c7600c;
-   color: #fff;
-   padding: 20px;
-   border-radius: 8px;
+    background-color: #c7600c;
+    color: #fff;
+    padding: 20px;
+    border-radius: 8px;
 }
 
-
+/* TARJETAS */
 .tarjeta {
-   background-color: #fff;
-   border: 1px solid #ccc;
-   border-radius: 8px;
-   padding: 20px;
-   margin: 20px auto;
-   max-width: 600px;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
 }
 
+/* TABLAS */
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    padding: 8px;
+}
 
+table {
+    width: 100%;
+}
+
+/* FORMULARIO */
+input {
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+/* BOTONES */
 button {
-   background-color: #000;
-   color: #fff;
-   border: none;
-   padding: 10px 20px;
-   font-size: 16px;
-   border-radius: 4px;
- cursor: pointer;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
 }
-
 
 button:hover {
-   background-color: #444;
+    background-color: #444;
 }
 
+/* EFECTOS HOVER EN LOS ENLACES */
+a {
+    color: #c7600c;
+    text-decoration: none;
+    transition: 0.3s;
+}
 
-table, th, td {
- border:1px solid black;
+a:hover {
+    background-color: yellow;
+    font-size: 18px;
+}
+
+/* FLEXBOX */
+.container {
+    display: flex;
+    background-color: DodgerBlue;
+    overflow-x: auto;
+    justify-content: flex-start;
+}
+
+.container div {
+    background-color: #f1f1f1;
+    margin: 10px;
+    padding: 10px;
+    font-size: 16px;
+    flex-shrink: 0;
+}
+
+/* IMÁGENES */
+.container img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* TEXTO DEBAJO DE LAS FOTOGRAFÍAS */
+.container p {
+    margin-top: 8px;
+}
+
+/* PIE DE PÁGINA */
+footer {
+    background-color: #c7600c;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 20px;
 }
